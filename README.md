@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**shreya-peyyala300/shreya-peyyala300** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Shreya** — a Data Engineer & Data Scientist based in Hyderabad, India.
 
-Here are some ideas to get you started:
+## 💼 What I Do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I design and build scalable data systems that transform raw data into actionable insights.
+
+- 🔄 Building robust ETL/ELT pipelines  
+- 📊 Developing data-driven solutions  
+- 🤖 Applying machine learning to solve real-world problems  
+- ☁️ Working with cloud-based data platforms  
+
+## 🧠 Interests
+
+- Big data & distributed systems  
+- Machine learning & AI  
+- Data visualization & storytelling  
+- Exploring emerging technologies  
+
+## 🚀 What Drives Me
+
+I’m passionate about turning complex data into meaningful impact — whether it's optimizing systems, uncovering insights, or enabling smarter decision-making.
+
+---
+
+Thanks for visiting my profile!
